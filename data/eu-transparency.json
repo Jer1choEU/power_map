@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -1300,12 +1300,6 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
-      "id": "eu-tr:organization:1815679101523-45",
-      "name": "Sea the Change srl",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
       "id": "eu-tr:organization:181769599305-25",
       "name": "GHELLA S.p.A.",
       "type": "organizzazione",
@@ -1416,12 +1410,6 @@
     {
       "id": "eu-tr:organization:199885935816-72",
       "name": "CERTIQUALITY S.r.l.",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
-      "id": "eu-tr:organization:2000708101533-40",
-      "name": "Logista S.p.A.",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7048,8 +7036,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-11-29",
-      "publishedAt": "2026-11-28"
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2026-11-29"
     }
   ],
   "relations": [
@@ -9849,19 +9837,6 @@
       ]
     },
     {
-      "id": "rel:eu-tr:1815679101523-45",
-      "from": "eu-tr:organization:1815679101523-45",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2025-11-26",
-      "validFrom": "2025-11-26",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
       "id": "rel:eu-tr:181769599305-25",
       "from": "eu-tr:organization:181769599305-25",
       "to": "eu-tr:institution:transparency-register",
@@ -10103,19 +10078,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2019-09-05",
       "validFrom": "2019-09-05",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:2000708101533-40",
-      "from": "eu-tr:organization:2000708101533-40",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2025-11-27",
-      "validFrom": "2025-11-27",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
