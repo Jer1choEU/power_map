@@ -1,12 +1,12 @@
 {
-  "exportDate": "2026-11-29",
-  "globalRegistrations": 18112,
-  "italianOrganizations": 1170,
-  "excludedOrOtherCountry": 16917,
+  "exportDate": "2026-12-01",
+  "globalRegistrations": 18171,
+  "italianOrganizations": 1178,
+  "excludedOrOtherCountry": 16968,
   "rejectedItalianRecords": 25,
   "sourceUrl": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
-  "downloadBytes": 119073533,
-  "archiveSha256": "c7adfbdcbc9fcc58d37e9b5d8fcb8477548cae43ba43ee49594231ab5b69c3c2",
+  "downloadBytes": 119496785,
+  "archiveSha256": "d9ed53dc579b9fd9e5a710d7b8cf508c43ce50c4333a329ef6a910f4ee43193c",
   "invalidXmlCharactersReplaced": 8,
   "automatic": true,
   "qualityGate": "eu-registrations-v1"
