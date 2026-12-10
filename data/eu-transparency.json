@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -390,6 +390,12 @@
     {
       "id": "eu-tr:organization:048639339015-29",
       "name": "Mer Mec SpA",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:048699535930-91",
+      "name": "Consiglio Nazionale del Notariato",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -2718,6 +2724,12 @@
     {
       "id": "eu-tr:organization:381331096044-91",
       "name": "RES4AFRICA",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:381650850683-69",
+      "name": "Sindacato Pensionati Italiani CGIL",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -5669,7 +5681,7 @@
     },
     {
       "id": "eu-tr:organization:803836850082-42",
-      "name": "Fondazione LIA",
+      "name": "Fondazione LIA ETS",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7066,8 +7078,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-09",
-      "publishedAt": "2026-12-08"
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2026-12-09"
     }
   ],
   "relations": [
@@ -7898,6 +7910,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2020-07-21",
       "validFrom": "2020-07-21",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:048699535930-91",
+      "from": "eu-tr:organization:048699535930-91",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2019-09-17",
+      "validFrom": "2019-09-17",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -12942,6 +12967,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2025-01-20",
       "validFrom": "2025-01-20",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:381650850683-69",
+      "from": "eu-tr:organization:381650850683-69",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2023-07-06",
+      "validFrom": "2023-07-06",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
