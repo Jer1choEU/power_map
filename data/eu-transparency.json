@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -976,6 +976,12 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
+      "id": "eu-tr:organization:134608131163-69",
+      "name": "Evolve Consorzio Stabile",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
       "id": "eu-tr:organization:134968792328-14",
       "name": "Wonderful Education srl",
       "type": "organizzazione",
@@ -1344,6 +1350,12 @@
     {
       "id": "eu-tr:organization:189140144165-48",
       "name": "Consorzio Recupero Vetro",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:189661446368-32",
+      "name": "Manifatture Sigaro Toscano S.r.l.",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -3318,6 +3330,12 @@
     {
       "id": "eu-tr:organization:459408292068-33",
       "name": "Dynamo S.p.A.",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:4612078107794-08",
+      "name": "Magis S.p.A.",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -5686,12 +5704,6 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
-      "id": "eu-tr:organization:803889421698-25",
-      "name": "FORUM DROGHE",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
       "id": "eu-tr:organization:8043035103787-71",
       "name": "TELLgen Srls",
       "type": "organizzazione",
@@ -6610,6 +6622,12 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
+      "id": "eu-tr:organization:9418874107836-62",
+      "name": "Coordinamento Uniamoci per la Ricerca - Sindrome di Down",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
       "id": "eu-tr:organization:942166532856-62",
       "name": "Università di Pisa",
       "type": "organizzazione",
@@ -6672,6 +6690,12 @@
     {
       "id": "eu-tr:organization:9487580106209-19",
       "name": "Life Cycle Engineering SpA",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:9493217107841-95",
+      "name": "APRI International",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -6958,6 +6982,12 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
+      "id": "eu-tr:organization:9875364107840-94",
+      "name": "GBE",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
       "id": "eu-tr:organization:989785743812-79",
       "name": "Animal Law Italia ETS",
       "type": "organizzazione",
@@ -7078,8 +7108,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-10",
-      "publishedAt": "2026-12-09"
+      "accessedAt": "2026-12-11",
+      "publishedAt": "2026-12-11"
     }
   ],
   "relations": [
@@ -9177,6 +9207,19 @@
       ]
     },
     {
+      "id": "rel:eu-tr:134608131163-69",
+      "from": "eu-tr:organization:134608131163-69",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2018-04-12",
+      "validFrom": "2018-04-12",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
       "id": "rel:eu-tr:134968792328-14",
       "from": "eu-tr:organization:134968792328-14",
       "to": "eu-tr:institution:transparency-register",
@@ -9977,6 +10020,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2021-09-22",
       "validFrom": "2021-09-22",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:189661446368-32",
+      "from": "eu-tr:organization:189661446368-32",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2022-05-03",
+      "validFrom": "2022-05-03",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -14254,6 +14310,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2024-05-14",
       "validFrom": "2024-05-14",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:4612078107794-08",
+      "from": "eu-tr:organization:4612078107794-08",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-11-25",
+      "validFrom": "2026-11-25",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -19382,19 +19451,6 @@
       ]
     },
     {
-      "id": "rel:eu-tr:803889421698-25",
-      "from": "eu-tr:organization:803889421698-25",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2016-05-28",
-      "validFrom": "2016-05-28",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
       "id": "rel:eu-tr:8043035103787-71",
       "from": "eu-tr:organization:8043035103787-71",
       "to": "eu-tr:institution:transparency-register",
@@ -21384,6 +21440,19 @@
       ]
     },
     {
+      "id": "rel:eu-tr:9418874107836-62",
+      "from": "eu-tr:organization:9418874107836-62",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-11-25",
+      "validFrom": "2026-11-25",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
       "id": "rel:eu-tr:942166532856-62",
       "from": "eu-tr:organization:942166532856-62",
       "to": "eu-tr:institution:transparency-register",
@@ -21521,6 +21590,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-09-11",
       "validFrom": "2026-09-11",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:9493217107841-95",
+      "from": "eu-tr:organization:9493217107841-95",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-12-07",
+      "validFrom": "2026-12-07",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -22132,6 +22214,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2016-05-06",
       "validFrom": "2016-05-06",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:9875364107840-94",
+      "from": "eu-tr:organization:9875364107840-94",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-12-11",
+      "validFrom": "2026-12-11",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
