@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -7108,8 +7108,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-11",
-      "publishedAt": "2026-12-11"
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-12"
     }
   ],
   "relations": [
