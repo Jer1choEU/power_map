@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -588,6 +588,12 @@
     {
       "id": "eu-tr:organization:0795101103969-44",
       "name": "ORI MARTIN SPA",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:0795164107888-59",
+      "name": "Elettromeccanica Tironi SRL",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -3430,6 +3436,12 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
+      "id": "eu-tr:organization:478947949243-34",
+      "name": "Maurizio Aronica",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
       "id": "eu-tr:organization:478977744955-91",
       "name": "Mundys Group",
       "type": "organizzazione",
@@ -5608,12 +5620,6 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
-      "id": "eu-tr:organization:7948094101713-85",
-      "name": "Stazione Zoologica Anton Dohrn",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
       "id": "eu-tr:organization:795983621293-47",
       "name": "Alleanza Italiana per lo Sviluppo Sostenibile - ETS",
       "type": "organizzazione",
@@ -7108,8 +7114,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-13",
-      "publishedAt": "2026-12-12"
+      "accessedAt": "2026-12-14",
+      "publishedAt": "2026-12-14"
     }
   ],
   "relations": [
@@ -8369,6 +8375,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-04-28",
       "validFrom": "2026-04-28",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:0795164107888-59",
+      "from": "eu-tr:organization:0795164107888-59",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-12-11",
+      "validFrom": "2026-12-11",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -14524,6 +14543,19 @@
       ]
     },
     {
+      "id": "rel:eu-tr:478947949243-34",
+      "from": "eu-tr:organization:478947949243-34",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2023-02-24",
+      "validFrom": "2023-02-24",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
       "id": "rel:eu-tr:478977744955-91",
       "from": "eu-tr:organization:478977744955-91",
       "to": "eu-tr:institution:transparency-register",
@@ -19237,19 +19269,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-03-23",
       "validFrom": "2026-03-23",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:7948094101713-85",
-      "from": "eu-tr:organization:7948094101713-85",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2025-12-12",
-      "validFrom": "2025-12-12",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
