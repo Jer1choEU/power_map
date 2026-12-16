@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -312,6 +312,12 @@
     {
       "id": "eu-tr:organization:0387363106163-11",
       "name": "F.A.I. Federazione Autotrasportatori Italiani",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:0389988107926-97",
+      "name": "STUDIO DUE EMME",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -3198,12 +3204,6 @@
     {
       "id": "eu-tr:organization:4393074107083-58",
       "name": "Grande Ospedale Metropolitano \"Bianchi-Melacrino-Morelli\" di Reggio Calabria",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
-      "id": "eu-tr:organization:440627727934-24",
-      "name": "Federazione Italiana Giuoco Calcio",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7114,8 +7114,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-14",
-      "publishedAt": "2026-12-14"
+      "accessedAt": "2026-12-16",
+      "publishedAt": "2026-12-15"
     }
   ],
   "relations": [
@@ -7777,6 +7777,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-09-11",
       "validFrom": "2026-09-11",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:0389988107926-97",
+      "from": "eu-tr:organization:0389988107926-97",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-11-24",
+      "validFrom": "2026-11-24",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -14030,19 +14043,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-11-04",
       "validFrom": "2026-11-04",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:440627727934-24",
-      "from": "eu-tr:organization:440627727934-24",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2017-08-04",
-      "validFrom": "2017-08-04",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
