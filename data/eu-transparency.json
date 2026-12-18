@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -694,12 +694,6 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
-      "id": "eu-tr:organization:0985375101762-65",
-      "name": "Manifattura Automobili Torino",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
       "id": "eu-tr:organization:098690717154-62",
       "name": "Università Cattolica del Sacro Cuore",
       "type": "organizzazione",
@@ -828,12 +822,6 @@
     {
       "id": "eu-tr:organization:114763891966-81",
       "name": "Arca Fondi SGR SpA",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
-      "id": "eu-tr:organization:114928239743-63",
-      "name": "Associazione Italiana Giovani Avvocati",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -1602,6 +1590,12 @@
     {
       "id": "eu-tr:organization:221589017973-83",
       "name": "European Alliance For Vision Research and Ophthalmology",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:222144794924-51",
+      "name": "D-Orbit SpA",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -3472,6 +3466,12 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
+      "id": "eu-tr:organization:4801206107971-32",
+      "name": "Fiamm Energy Technology S.p.A.",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
       "id": "eu-tr:organization:4802476100313-91",
       "name": "Studio Legale Fabiano",
       "type": "organizzazione",
@@ -5242,12 +5242,6 @@
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
     {
-      "id": "eu-tr:organization:7346832101782-55",
-      "name": "Associazione Imprese Subacquee Italiane",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
       "id": "eu-tr:organization:735105696568-56",
       "name": "Guala Pack Spa",
       "type": "organizzazione",
@@ -5862,6 +5856,12 @@
     {
       "id": "eu-tr:organization:8293663105386-91",
       "name": "Un Ponte Per ETS",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:8309089107967-32",
+      "name": "CELME SRL",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7126,8 +7126,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-17",
-      "publishedAt": "2026-12-16"
+      "accessedAt": "2026-12-18",
+      "publishedAt": "2026-12-17"
     }
   ],
   "relations": [
@@ -8614,19 +8614,6 @@
       ]
     },
     {
-      "id": "rel:eu-tr:0985375101762-65",
-      "from": "eu-tr:organization:0985375101762-65",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2025-12-15",
-      "validFrom": "2025-12-15",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
       "id": "rel:eu-tr:098690717154-62",
       "from": "eu-tr:organization:098690717154-62",
       "to": "eu-tr:institution:transparency-register",
@@ -8907,19 +8894,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2024-05-12",
       "validFrom": "2024-05-12",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:114928239743-63",
-      "from": "eu-tr:organization:114928239743-63",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2020-09-29",
-      "validFrom": "2020-09-29",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -10584,6 +10558,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2015-06-26",
       "validFrom": "2015-06-26",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:222144794924-51",
+      "from": "eu-tr:organization:222144794924-51",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2024-11-29",
+      "validFrom": "2024-11-29",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -14633,6 +14620,19 @@
       ]
     },
     {
+      "id": "rel:eu-tr:4801206107971-32",
+      "from": "eu-tr:organization:4801206107971-32",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-12-14",
+      "validFrom": "2026-12-14",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
       "id": "rel:eu-tr:4802476100313-91",
       "from": "eu-tr:organization:4802476100313-91",
       "to": "eu-tr:institution:transparency-register",
@@ -18468,19 +18468,6 @@
       ]
     },
     {
-      "id": "rel:eu-tr:7346832101782-55",
-      "from": "eu-tr:organization:7346832101782-55",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2025-12-04",
-      "validFrom": "2025-12-04",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
       "id": "rel:eu-tr:735105696568-56",
       "from": "eu-tr:organization:735105696568-56",
       "to": "eu-tr:institution:transparency-register",
@@ -19814,6 +19801,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2026-07-21",
       "validFrom": "2026-07-21",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:8309089107967-32",
+      "from": "eu-tr:organization:8309089107967-32",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2026-12-14",
+      "validFrom": "2026-12-14",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
