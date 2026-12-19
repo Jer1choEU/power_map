@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -2070,12 +2070,6 @@
     {
       "id": "eu-tr:organization:284336314886-25",
       "name": "Snam S.p.A.",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
-      "id": "eu-tr:organization:284353695195-09",
-      "name": "Confederazione Produttori Agricoli",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7126,8 +7120,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-18",
-      "publishedAt": "2026-12-17"
+      "accessedAt": "2026-12-19",
+      "publishedAt": "2026-12-18"
     }
   ],
   "relations": [
@@ -11598,19 +11592,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2014-11-07",
       "validFrom": "2014-11-07",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:284353695195-09",
-      "from": "eu-tr:organization:284353695195-09",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2024-12-18",
-      "validFrom": "2024-12-18",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
