@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mode": "real",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "entities": [
     {
       "id": "eu-tr:institution:transparency-register",
@@ -1710,6 +1710,12 @@
     {
       "id": "eu-tr:organization:23456089829-33",
       "name": "Bistoncini Partners",
+      "type": "organizzazione",
+      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
+    },
+    {
+      "id": "eu-tr:organization:235251334344-44",
+      "name": "Associazione Italiana dei Professionisti per la Sicurezza Stradale",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -4008,12 +4014,6 @@
     {
       "id": "eu-tr:organization:55507619225-88",
       "name": "Confederazione Nazionale Coldiretti",
-      "type": "organizzazione",
-      "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
-    },
-    {
-      "id": "eu-tr:organization:555673740431-45",
-      "name": "ASSOCIAZIONE LA CASA DI SABBIA ONLUS",
       "type": "organizzazione",
       "description": "Organizzazione con sede in Italia iscritta al Registro per la trasparenza dell'UE. L'iscrizione non implica comportamenti illeciti."
     },
@@ -7102,8 +7102,8 @@
       "title": "EU Transparency Register — registered organizations",
       "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest",
       "publisher": "European Commission — Transparency Register",
-      "accessedAt": "2026-12-20",
-      "publishedAt": "2026-12-19"
+      "accessedAt": "2026-12-21",
+      "publishedAt": "2026-12-20"
     }
   ],
   "relations": [
@@ -10794,6 +10794,19 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2012-10-09",
       "validFrom": "2012-10-09",
+      "validTo": null,
+      "sourceIds": [
+        "source:eu-transparency"
+      ]
+    },
+    {
+      "id": "rel:eu-tr:235251334344-44",
+      "from": "eu-tr:organization:235251334344-44",
+      "to": "eu-tr:institution:transparency-register",
+      "type": "iscrizione",
+      "label": "Iscrizione al Registro per la trasparenza dell'UE",
+      "eventDate": "2019-03-22",
+      "validFrom": "2019-03-22",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
@@ -15773,19 +15786,6 @@
       "label": "Iscrizione al Registro per la trasparenza dell'UE",
       "eventDate": "2012-07-27",
       "validFrom": "2012-07-27",
-      "validTo": null,
-      "sourceIds": [
-        "source:eu-transparency"
-      ]
-    },
-    {
-      "id": "rel:eu-tr:555673740431-45",
-      "from": "eu-tr:organization:555673740431-45",
-      "to": "eu-tr:institution:transparency-register",
-      "type": "iscrizione",
-      "label": "Iscrizione al Registro per la trasparenza dell'UE",
-      "eventDate": "2020-12-09",
-      "validFrom": "2020-12-09",
       "validTo": null,
       "sourceIds": [
         "source:eu-transparency"
